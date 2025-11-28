@@ -1,0 +1,53 @@
+header h1{
+    font-size: 20.8px;
+    font-weight: 900;
+}
+header button{
+    text-align: center;
+}
+li a:active{
+text-decoration: underline;
+}
+header li{
+    font-size: 17.6px;
+    font-weight: 300;
+}
+.hero-section {
+    /* 'your-background-image.jpg' ki jagah apni asal image ka path dalen */
+    /* linear-gradient se dark overlay aur image aati hai */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://preview.colorlib.com/theme/oneschool/images/hero_1.jpg.webp');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh; /* Puri screen ki height */
+    padding: 60px 0;
+}
+#button1 {
+    background-color: #8b71d6;
+    border-color: #8b71d6;
+    color: white;
+    /* Yeh line zarur likhen taa ke mouse laane par rang na badle */
+}
+#button1:hover {
+    background-color: #7a63c2;
+    border-color: #7a63c2;
+    color: white;
+}
+
+/* SIGN UP Button ka halka (light) purple color */
+#button{
+    background-color: #a788f5;
+    padding: 14px 30px ;
+    border-color: #a788f5;
+    color: white;
+}
+#button:hover {
+    background-color: #9078d4;
+    border-color: #9078d4;
+    color: white;
+}
+
+/* Sign Up form ke card ka size set karne ke liye */
+.signup-card {
+    max-width: 400px; /* Card ki zyada se zyada chaurai (width) */
+    width: 100%;
+}
